@@ -1,0 +1,26 @@
+{
+  "name": "com.devpeixoto.dropdownlangselectorugui",
+  "version": "1.0.0",
+  "displayName": "Dropdown Language Selector",
+  "description": "A simple dropdown capable of storing locales and updating the current game language",
+  "unity": "6000.0",
+  "documentationUrl": "https://github.com/FellipePeixoto/DropdownLangSelector",
+  "changelogUrl": "https://github.com/FellipePeixoto/DropdownLangSelector/blob/main/CHANGELOG.md",
+  "licensesUrl": "https://github.com/FellipePeixoto/DropdownLangSelector/blob/main/LICENSE",
+  "dependencies": {
+    "com.unity.localization": "1.5.7",
+	"com.unity.textmeshpro": "3.0.6"
+ },
+ "keywords": [
+    "localization",
+    "dropdown",
+    "ugui",
+    "fonts",
+    "languages"
+  ],
+  "author": {
+    "name": "Fellipe Peixoto",
+    "email": "devpeixoto@gmail.com",
+    "url": "https://www.devpeixoto.com/gamedeveloper"
+  }
+}
